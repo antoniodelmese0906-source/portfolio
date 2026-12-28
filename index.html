@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antonio Del Mese · Creative Strategist</title>
+<meta name="claude:search" content="Portfolio of Antonio Del Mese, a direct-response creative strategist for DTC brands. Six pieces of ad work, each shown next to the ad, review or test it started from: four tests with a number and two teardowns. Also shows one VSL script with every persuasion element marked in color, the five sheets he gives an editor and why, his method step by step, static and native ads, live landing pages, and how to contact him. A long white page with condensed black headlines, red marker underlines, a color-marked script table and before and after charts.">
+<meta name="description" content="Direct-response creative strategist. Six pieces of work next to the ad they started from, one script with every persuasion element marked, and the five sheets I give an editor.">
+<meta property="og:title" content="Antonio Del Mese · Creative Strategist">
+<meta property="og:description" content="Six pieces of work next to the ad they started from, one script with every persuasion element marked, and the five sheets I give an editor. No spend figure.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a test log. White paper, ink, hairlines; each case is a file with fixed fields.
+   One loud thing: condensed black headlines with a red marker stroke (the marker from the winning ad). */
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --wash: #f2f4f1;
+  --ink: #14171b;
+  --muted: #5c646d;
+  --line: #d9dde0;
+  --red: #d42a1e;
+  --teal: #0f6e5f;
+  --grey-bar: #b9bdc0;
+  --display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --wrap: 1120px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { color: var(--red); }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+.mono { font-family: var(--mono); font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+h1, h2, h3 { font-family: var(--display); font-stretch: 75%; font-weight: 800; line-height: 1; margin: 0; text-wrap: balance; letter-spacing: -.005em; }
+p { margin: 0; }
+.measure { max-width: 64ch; }
+
+/* nav */
+.nav { position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,.94); border-bottom: 1px solid var(--line); }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 54px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
+.nav .who { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: 19px; text-decoration: none; }
+.nav ul { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
+.nav ul a { font-family: var(--mono); font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
+.nav ul a:hover { color: var(--red); }
+
+/* hero */
+.hero { padding: 72px 0 56px; }
+.hero h1 { font-size: clamp(2.7rem, 8.2vw, 6.4rem); line-height: .93; margin: 18px 0 28px; max-width: 15ch; }
+.mark { position: relative; white-space: nowrap; }
+.mark svg { position: absolute; left: -2%; bottom: -.16em; width: 104%; height: .28em; overflow: visible; }
+.mark path { fill: none; stroke: var(--red); stroke-width: 9; stroke-linecap: round; stroke-dasharray: 620; stroke-dashoffset: 0; animation: draw .9s .25s ease-out backwards; }
+@keyframes draw { from { stroke-dashoffset: 620; } }
+@media (prefers-reduced-motion: reduce) { .mark path { animation: none; } html { scroll-behavior: auto; } }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 360px); gap: 48px; align-items: end; }
+.index { border-top: 2px solid var(--ink); padding-top: 14px; margin-bottom: 6px; }
+.index ol { list-style: none; margin: 10px 0 0; padding: 0; counter-reset: c; }
+.index li { counter-increment: c; border-top: 1px solid var(--line); }
+.index a { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 8px; align-items: baseline; padding: 10px 0; text-decoration: none; font-size: 15px; line-height: 1.3; }
+.index a::before { content: "0" counter(c); font-family: var(--mono); font-size: 12px; color: var(--red); }
+.index a b { font-family: var(--display); font-stretch: 80%; font-weight: 700; font-size: 16px; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--teal); }
+.index a:hover span { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.hero .lede { font-size: 1.24rem; line-height: 1.45; max-width: 46ch; }
+.hero .cta { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-top: 30px; }
+.btn { display: inline-block; background: var(--ink); color: #fff; font-family: var(--display); font-stretch: 85%; font-weight: 700; font-size: 17px; padding: 13px 22px; text-decoration: none; border-radius: 2px; }
+.btn:hover { background: var(--red); color: #fff; }
+.btn.ghost { background: none; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.btn.ghost:hover { background: var(--ink); color: #fff; }
+
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 2px solid var(--ink); margin-top: 60px; }
+.stat { padding: 20px 20px 4px 0; border-right: 1px solid var(--line); }
+.stat + .stat { padding-left: 20px; }
+.stat:last-child { border-right: 0; }
+.stat b { display: block; font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: clamp(2.1rem, 4.4vw, 3.3rem); line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.stat b i { font-style: normal; color: var(--teal); }
+.stat span { display: block; margin-top: 8px; font-size: 14.5px; line-height: 1.35; color: var(--muted); max-width: 24ch; }
+
+/* sections */
+section { padding: 72px 0; border-top: 1px solid var(--line); }
+section, .case, header { scroll-margin-top: 62px; }
+.sec-head { display: grid; gap: 14px; margin-bottom: 40px; }
+.sec-head h2 { font-size: clamp(2rem, 4.6vw, 3.4rem); max-width: 20ch; }
+.sec-head p { max-width: 62ch; color: var(--ink); }
+
+/* process */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 2px solid var(--ink); counter-reset: s; }
+.step { padding: 22px 24px 26px 0; border-bottom: 1px solid var(--line); display: grid; gap: 8px; align-content: start; }
+.step:not(:nth-child(3n+1)) { padding-left: 24px; border-left: 1px solid var(--line); }
+.step h3 { font-size: 1.5rem; }
+.step h3::before { counter-increment: s; content: "0" counter(s); font-family: var(--mono); font-stretch: 100%; font-weight: 500; font-size: 12.5px; color: var(--red); letter-spacing: .06em; display: block; margin-bottom: 8px; }
+.step p { font-size: 15.5px; }
+.step .out { font-size: 14.5px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 8px; margin-top: 4px; }
+.step .out b { font-family: var(--mono); font-weight: 500; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); margin-right: 6px; }
+
+/* cases */
+.case { padding: 44px 0 52px; border-top: 2px solid var(--ink); display: grid; gap: 28px; }
+.case-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px 32px; align-items: end; }
+.case-top .mono b { color: var(--red); font-weight: 500; }
+.case-top h3 { font-size: clamp(1.7rem, 3.6vw, 2.6rem); max-width: 22ch; margin-top: 10px; }
+.figure-big { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; text-align: right; }
+.figure-big .was { color: var(--grey-bar); }
+.figure-big .now { color: var(--teal); }
+.figure-big small { display: block; font-family: var(--mono); font-stretch: 100%; font-weight: 400; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-top: 8px; }
+.fields { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 0; margin: 0; }
+.fields dt { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 14px 16px 14px 0; border-top: 1px solid var(--line); }
+.fields dd { margin: 0; padding: 12px 0 14px; border-top: 1px solid var(--line); max-width: 66ch; }
+.fields dd.key { font-weight: 500; }
+.links { display: flex; gap: 10px 22px; flex-wrap: wrap; font-weight: 500; }
+.links a::after { content: " ↗"; color: var(--red); }
+
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.pair figure, figure.solo { margin: 0; display: grid; gap: 10px; align-content: start; }
+.pair figcaption, figure.solo figcaption { display: grid; gap: 2px; }
+.pair figcaption b, figure.solo figcaption b { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+.pair .mine figcaption b { color: var(--red); }
+.pair figcaption span, figure.solo figcaption span { font-size: 14.5px; color: var(--muted); }
+.pair img, figure.solo img, .shot img { border: 1px solid var(--line); }
+.pair.wide { grid-template-columns: 987fr 1170fr; }
+
+/* native charts */
+.chart { background: var(--wash); padding: 24px 24px 22px; display: grid; gap: 16px; }
+.chart h4 { margin: 0; font-family: var(--display); font-stretch: 80%; font-weight: 700; font-size: 1.25rem; line-height: 1.1; }
+.chart .sub { font-size: 14px; color: var(--muted); margin-top: -10px; }
+.rows { display: grid; gap: 10px; }
+.row { display: grid; grid-template-columns: minmax(120px, 230px) minmax(0, 1fr); gap: 14px; align-items: center; }
+.row > span { font-size: 14.5px; font-weight: 500; line-height: 1.25; }
+.track { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.bar { height: 26px; background: var(--grey-bar); flex: 0 0 auto; }
+.bar.red { background: var(--red); }
+.bar.teal { background: var(--teal); }
+.bar.range { background: repeating-linear-gradient(135deg, var(--grey-bar) 0 4px, #dfe2e3 4px 8px); margin-left: -10px; }
+.track em { font-style: normal; font-family: var(--display); font-stretch: 80%; font-weight: 700; font-size: 16px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.group-label { font-family: var(--mono); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+.chart .note { font-size: 14.5px; color: var(--muted); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+
+/* timeline */
+.tl { display: grid; gap: 22px; }
+.tl-row { display: grid; gap: 6px; }
+.tl-row > span { font-size: 14.5px; font-weight: 500; }
+.tl-bar { position: relative; height: 30px; background: var(--grey-bar); }
+.tl-bar.cut { width: 34.6%; background: var(--teal); }
+.tl-bar .leave { position: absolute; top: 0; bottom: 0; left: 36.4%; width: 9.1%; background: var(--red); }
+.tl-bar .offer { position: absolute; top: -6px; bottom: -6px; width: 3px; background: var(--ink); }
+.tl-ticks { position: relative; height: 34px; font-family: var(--mono); font-size: 11.5px; color: var(--muted); }
+.tl-ticks i { position: absolute; top: 4px; font-style: normal; white-space: nowrap; }
+
+/* tables */
+.tbl { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+.tbl th { text-align: left; font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 0 16px 10px 0; border-bottom: 2px solid var(--ink); }
+.tbl td { vertical-align: top; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+.tbl td:last-child, .tbl th:last-child { padding-right: 0; }
+.tbl .k { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: 1.6rem; line-height: 1; color: var(--red); white-space: nowrap; }
+.tbl .k small { display: block; font-family: var(--mono); font-stretch: 100%; font-weight: 500; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); margin-top: 6px; }
+.scroll { overflow-x: auto; }
+.scroll .tbl { min-width: 620px; }
+.verdict { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+.verdict.no { color: var(--red); }
+.verdict.yes { color: var(--teal); }
+
+/* quote pair */
+.quotes { display: grid; grid-template-columns: 1fr auto 1fr; gap: 18px; align-items: center; }
+.q { padding: 26px 26px 24px; background: var(--wash); display: grid; gap: 12px; }
+.q.mine { background: none; box-shadow: inset 0 0 0 2px var(--ink); }
+.q b { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.q.mine b { color: var(--red); }
+.q p { font-size: 1.35rem; line-height: 1.3; font-style: italic; }
+.q.mine p { font-style: normal; font-weight: 500; }
+.arrow { font-family: var(--display); font-size: 2rem; color: var(--red); }
+
+/* cards */
+.cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.card { display: grid; gap: 10px; align-content: start; }
+.card img { border: 1px solid var(--line); }
+.card b { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+.card p { font-size: 15px; }
+.card .res { font-family: var(--display); font-stretch: 80%; font-weight: 700; color: var(--teal); font-size: 1.1rem; }
+.pages { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.pages .pg { display: grid; gap: 8px; text-decoration: none; }
+.pages a.pg:hover img { border-color: var(--red); }
+.pages .pg b { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+.pages img { border: 1px solid var(--line); }
+.pull { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: clamp(1.6rem, 3.4vw, 2.5rem); line-height: 1.02; max-width: 24ch; text-wrap: balance; }
+.split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 40px; align-items: start; }
+.stack { display: grid; gap: 16px; align-content: start; }
+.block { display: grid; gap: 28px; }
+
+/* contact */
+.contact { background: var(--ink); color: #fff; border-top: 0; }
+.contact h2 { font-size: clamp(2.2rem, 6vw, 4.6rem); max-width: 18ch; line-height: .95; }
+.contact p { color: #c9cdd1; max-width: 52ch; }
+.contact .btn { background: var(--red); }
+.contact .btn:hover { background: #fff; color: var(--ink); }
+.contact .handle { font-family: var(--mono); font-size: 15px; color: #fff; }
+footer { background: var(--ink); color: #8c949c; font-family: var(--mono); font-size: 12px; letter-spacing: .04em; padding: 0 0 36px; }
+
+
+/* manifesto */
+.manifesto { background: var(--wash); border-top: 2px solid var(--ink); }
+.manifesto h2 { font-size: clamp(2rem, 4.6vw, 3.4rem); max-width: 14ch; }
+.manifesto s { text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: .09em; }
+
+/* marked script */
+.c-loop { background: #FFF2A8; } .c-vague { background: #E3D4FF; } .c-abs { background: #CFF2D0; }
+.c-cmd { background: #FFD3A6; } .c-pre { background: #CFE8FF; } .c-mech { background: #FFD0E0; }
+.c-voc { background: #C8F0EC; } .c-proof { background: #D9E2F3; } .c-mind { background: #FCE4C4; }
+.c-id { background: #E6F5B0; } .c-risk { background: #FFC9C9; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.legend span { font-size: 13.5px; font-weight: 500; padding: 5px 10px; line-height: 1.3; }
+.legend b { font-family: var(--mono); font-weight: 500; margin-left: 6px; }
+.script { width: 100%; border-collapse: collapse; }
+.script th { text-align: left; font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 0 20px 10px 0; border-bottom: 2px solid var(--ink); }
+.script td { vertical-align: top; padding: 13px 20px 13px 0; border-bottom: 1px solid var(--line); }
+.script td:first-child { width: 56%; font-size: 1.08rem; line-height: 1.6; }
+.script td:last-child { padding-right: 0; }
+.script .sec td { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--red); padding: 26px 0 8px; border-bottom: 1px solid var(--ink); width: auto; line-height: 1.3; }
+.script mark { color: inherit; padding: 2px 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.script .why { display: grid; gap: 6px; }
+.script .why p { font-size: 14px; line-height: 1.4; padding: 7px 10px; }
+
+/* brief sheets */
+.sheet { padding: 40px 0 44px; border-top: 2px solid var(--ink); display: grid; gap: 24px; }
+.sheet-top { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 16px 40px; align-items: start; }
+.sheet-top .mono b { color: var(--red); font-weight: 500; }
+.sheet-top h3 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); margin-top: 10px; max-width: 18ch; }
+.whybox { background: var(--wash); padding: 18px 20px; font-size: 15.5px; }
+.whybox b { display: block; font-family: var(--mono); font-weight: 500; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--red); margin-bottom: 6px; }
+.tbl .os { font-family: var(--display); font-stretch: 78%; font-weight: 800; font-size: 1.02rem; line-height: 1.1; }
+.rules { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 32px; font-size: 15px; }
+.rules li { padding-left: 16px; border-left: 3px solid var(--red); }
+.voice { display: grid; gap: 12px; background: var(--wash); padding: 24px; font-size: 1.08rem; line-height: 1.6; }
+.voice i { font-style: normal; font-family: var(--mono); font-size: 12px; color: var(--red); border: 1px solid var(--red); padding: 1px 6px; margin-right: 4px; white-space: nowrap; }
+
+/* method, versus */
+.method td:nth-child(2) { white-space: nowrap; }
+.method .k { font-size: 1.15rem; }
+.tools { margin-top: 28px; font-size: 15px; color: var(--muted); max-width: 90ch; }
+.tools b { font-family: var(--mono); font-weight: 500; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); margin-right: 10px; }
+.versus td:nth-child(2) { color: var(--muted); width: 34%; }
+.versus td:nth-child(3) { font-weight: 500; }
+.versus td:first-child { white-space: nowrap; }
+.cards3.duo { grid-template-columns: repeat(2, minmax(0, 360px)); }
+.covered { font-size: 14.5px; color: var(--muted); margin-top: 18px; }
+
+@media (max-width: 900px) {
+  .sheet-top { grid-template-columns: 1fr; }
+  .rules { grid-template-columns: 1fr; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  .stat:nth-child(2) { border-right: 0; }
+  .stat:nth-child(3) { padding-left: 0; }
+  .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .steps { grid-template-columns: 1fr 1fr; }
+  .step:not(:nth-child(3n+1)) { padding-left: 0; border-left: 0; }
+  .step:nth-child(even) { padding-left: 24px; border-left: 1px solid var(--line); }
+  .cards3 { grid-template-columns: 1fr 1fr; }
+  .pages { grid-template-columns: repeat(3, 1fr); }
+  .two, .split, .hero-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .wrap { padding: 0 18px; }
+  .nav { position: static; }
+  .nav ul { gap: 14px; }
+  section, .case, header { scroll-margin-top: 8px; }
+  .hero { padding: 44px 0 40px; }
+  section { padding: 52px 0; }
+  .steps { grid-template-columns: 1fr; }
+  .step:nth-child(even) { padding-left: 0; border-left: 0; }
+  .case-top { grid-template-columns: 1fr; }
+  .figure-big { text-align: left; }
+  .fields { grid-template-columns: 1fr; }
+  .fields dt { padding-bottom: 0; }
+  .fields dd { border-top: 0; padding-top: 4px; }
+  .pair, .pair.wide { grid-template-columns: 1fr; }
+  .quotes { grid-template-columns: 1fr; }
+  .script thead { display: none; }
+  .script td, .script td:first-child { display: block; width: auto; padding-right: 0; }
+  .script tr:not(.sec) td:first-child { border-bottom: 0; padding-bottom: 4px; }
+  .script tr:not(.sec) td:last-child { padding-top: 4px; }
+  .cards3.duo { grid-template-columns: 1fr; }
+  .arrow { transform: rotate(90deg); justify-self: center; }
+  .cards3 { grid-template-columns: 1fr; }
+  .pages { grid-template-columns: 1fr 1fr; }
+  .row { grid-template-columns: 1fr; gap: 4px; }
+  .stat b { font-size: 2rem; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a class="who" href="#top">Antonio Del Mese</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#script">Script</a></li>
+      <li><a href="#brief">Briefs</a></li>
+      <li><a href="#method">Method</a></li>
+      <li><a href="#ads">Ads</a></li>
+      <li><a href="#pages">Pages</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+    <div>
+    <p class="mono">Creative strategist · Direct response · DTC · Malta, remote, US hours</p>
+    <h1>I find out why an ad sold. Then I build the next one <span class="mark">on purpose.<svg viewBox="0 0 600 30" preserveAspectRatio="none" aria-hidden="true"><path d="M6 18 C 120 6, 250 26, 380 12 S 560 10, 594 16"/></svg></span></h1>
+    <p class="lede">I write the script and the shot-by-shot brief your editor cuts from, pick the page the ad lands on, and trace the result back to one variable. I don't edit.</p>
+    <div class="cta">
+      <a class="btn" href="https://x.com/ecomtonyy" target="_blank" rel="noopener">DM @ecomtonyy on X</a>
+      <a class="btn ghost" href="#work">See the work</a>
+    </div>
+    </div>
+    <aside class="index" aria-label="The six cases">
+      <p class="mono">Six cases, each next to its source</p>
+      <ol>
+        <li><a href="#case-01"><span>Same video ad, two doors</span><b>$139 → $62</b></a></li>
+        <li><a href="#case-02"><span>The upsell VSL nobody finished</span><b>3% → 28%</b></a></li>
+        <li><a href="#case-03"><span>The loser on the wrong first line</span><b>0.37 → 1.68</b></a></li>
+        <li><a href="#case-04"><span>A competitor's top ad, rebuilt for a different product</span><b></b></a></li>
+        <li><a href="#case-05"><span>A competitor's ad, cut by cut, then the brief</span><b></b></a></li>
+        <li><a href="#case-06"><span>A one-star review, turned into a script line</span><b></b></a></li>
+      </ol>
+    </aside>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>2,486</b><span>ads scripted, briefed and launched</span></div>
+      <div class="stat"><b>69,036</b><span>customer texts read and sorted for one product</span></div>
+      <div class="stat"><b><i>−55%</i></b><span>cost per order on the same video ad, once a quiz sat between the ad and the product page</span></div>
+      <div class="stat"><b>3% → <i>28%</i></b><span>upsell take rate after I cut my own VSL script</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="manifesto" id="no-spend">
+  <div class="wrap">
+    <div class="split">
+      <div class="stack">
+        <p class="mono">What you won't find on this page</p>
+        <h2><s>"$5M in ad spend managed."</s></h2>
+      </div>
+      <div class="stack">
+        <p>"$2M spent." "$3M spent." "$5M managed." It is the first line of almost every creative strategist's portfolio. It was the client's money, on an account that was scaling before they got the login. Anyone can spend five million dollars that isn't theirs.</p>
+        <p>A spend figure tells you how big the budget was. It says nothing about what that person wrote, or whether it sold.</p>
+        <p><b>There is no spend figure here.</b> Every number on this page was paid for with my own money, on my own brands. A bad ad cost me and nobody else. So you get the work instead: the ad it started from, the script, the brief, the result, and the tests that lost.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">Selected work</p>
+      <h2>Six pieces of work, each next to where it started.</h2>
+      <p>Every piece below starts from something that already exists: a competitor's ad, a buyer's review, or a test of my own that lost. Four are tests with a number: where it started, what I did, what moved. Two are teardowns that show how I get from someone else's ad to my brief.</p>
+      <p>The pages are live and the videos are linked. On a call I'll open the ad account.</p>
+    </div>
+
+    <!-- CASE 01 -->
+    <article class="case" id="case-01">
+      <div class="case-top">
+        <div>
+          <p class="mono"><b>Case 01</b> · Funnel · US cold traffic · Quiz in front of the page</p>
+          <h3>Same video ad, two doors</h3>
+        </div>
+        <p class="figure-big"><span class="was">$139</span> → <span class="now">$62</span><small>cost per order, same ad</small></p>
+      </div>
+      <dl class="fields">
+        <dt>Before</dt><dd>US cold traffic. The video ad from case 04, sent straight to the product page: $139 per order.</dd>
+        <dt>What I did</dt><dd>I kept the ad and put a short quiz between the ad and the page.</dd>
+        <dt>After</dt><dd class="key">Same ad through the quiz: $62 per order. Cost per order down 55%, and the ad never changed. Across the whole account, over 10 days: $233 per order on the direct product page, $68 through the quiz. 3.4 times cheaper.</dd>
+        <dt>What it changed</dt><dd>I stopped sending cold video straight to a product page. The door is part of the winner.</dd>
+      </dl>
+      <div class="two">
+        <div class="chart">
+          <h4>Cost per order, by where the ad sent the click</h4>
+          <div class="rows">
+            <p class="group-label">The same video ad</p>
+            <div class="row"><span>Straight to the product page</span><div class="track"><div class="bar red" style="width:42%"></div><em>$139</em></div></div>
+            <div class="row"><span>Through the quiz</span><div class="track"><div class="bar teal" style="width:18.6%"></div><em>$62</em></div></div>
+            <p class="group-label">The whole account, over 10 days</p>
+            <div class="row"><span>Straight to the product page</span><div class="track"><div class="bar red" style="width:70%"></div><em>$233</em></div></div>
+            <div class="row"><span>Through the quiz</span><div class="track"><div class="bar teal" style="width:20.4%"></div><em>$68</em></div></div>
+          </div>
+          <p class="note">I read 1,598 ads from the three competitors scaling in this niche. Not one sends traffic to a quiz.</p>
+        </div>
+        <div class="chart">
+          <h4>Who takes the quiz, and who buys</h4>
+          <p class="sub">Grey: everyone who takes the quiz. Green: the ones who buy.</p>
+          <div class="rows">
+            <div class="row"><span>Says "bleeding" first</span><div class="track"><div class="bar" style="width:29.4%"></div><div class="bar range" style="width:14%"></div><em>21–31%</em></div></div>
+            <div class="row"><span></span><div class="track"><div class="bar teal" style="width:54.6%"></div><em>39%</em></div></div>
+            <div class="row"><span>Age 65–74</span><div class="track"><div class="bar" style="width:35%"></div><div class="bar range" style="width:7%"></div><em>25–30%</em></div></div>
+            <div class="row"><span></span><div class="track"><div class="bar teal" style="width:61.6%"></div><em>44%</em></div></div>
+            <div class="row"><span>Fear: "living like this forever"</span><div class="track"><div class="bar" style="width:49%"></div><div class="bar range" style="width:9.8%"></div><em>35–42%</em></div></div>
+            <div class="row"><span></span><div class="track"><div class="bar teal" style="width:70%"></div><em>50%</em></div></div>
+          </div>
+          <p class="note">Research is a guess until buyers confirm it. So the quiz doubles as a survey, and I match the answers to the orders. Buyers skew older, say "bleeding" first and fear this is forever.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- CASE 02 -->
+    <article class="case" id="case-02">
+      <div class="case-top">
+        <div>
+          <p class="mono"><b>Case 02</b> · Upsell VSL · Script cut from retention</p>
+          <h3>The upsell VSL nobody finished</h3>
+        </div>
+        <p class="figure-big"><span class="was">3%</span> → <span class="now">28%</span><small>buyers who took the upsell</small></p>
+      </div>
+      <dl class="fields">
+        <dt>Before</dt><dd>My first upsell VSL ran 22 minutes, with the offer at 15:45. 3% of buyers took it.</dd>
+        <dt>What I did</dt><dd>I read the retention. Half of the few still listening left between minute 8 and minute 10, before the product had appeared. I cut the script to 7:37, moved the offer to 4:14 and raised the price of both packs.</dd>
+        <dt>After</dt><dd class="key">Take rate went from 3% to 28%. Average order $57 → $105, up 84%. Some of the 12-packs came back as refunds.</dd>
+        <dt>What it changed</dt><dd>Twelve bottles is a big first step for a new buyer. I now read refunds next to average order before I call an upsell a win.</dd>
+      </dl>
+      <div class="chart">
+        <h4>Where the offer sat in the script</h4>
+        <div class="tl">
+          <div class="tl-row">
+            <span>First script · 22 minutes</span>
+            <div class="tl-bar"><div class="leave"></div><div class="offer" style="left:71.6%"></div></div>
+            <div class="tl-ticks"><i style="left:0">0:00</i><i style="left:36.4%; color:var(--red)">8:00 to 10:00 · half leave</i><i style="left:71.6%; color:var(--ink)">15:45 · offer</i></div>
+          </div>
+          <div class="tl-row">
+            <span>The cut · 7:37</span>
+            <div class="tl-bar cut"><div class="offer" style="left:55.6%"></div></div>
+            <div class="tl-ticks"><i style="left:0">0:00</i><i style="left:19.2%; color:var(--ink)">4:14 · offer</i></div>
+          </div>
+        </div>
+        <p class="note">Both bars are drawn to the same scale. In the first script the offer sat almost six minutes past the point where half the remaining listeners dropped off.</p>
+      </div>
+      <p class="links"><a href="https://antoniodelmese0906-source.github.io/vr-media/vsl-upsell-us-corta-v4.mp4" target="_blank" rel="noopener">Watch the 7:37 cut</a><a href="https://try.vitalrems.com/us-upsell-4" target="_blank" rel="noopener">See it on the page</a></p>
+    </article>
+
+    <!-- CASE 03 -->
+    <article class="case" id="case-03">
+      <div class="case-top">
+        <div>
+          <p class="mono"><b>Case 03</b> · Native ad · UK · Hook test</p>
+          <h3>The loser that was running the wrong first line</h3>
+        </div>
+        <p class="figure-big"><span class="was">0.37</span> → <span class="now">1.68</span><small>ROAS, same body, two hooks</small></p>
+      </div>
+      <dl class="fields">
+        <dt>Before</dt><dd>A native ad, a family doctor saying doctors get this too, was filed as a loser: ROAS 0.77 across the family.</dd>
+        <dt>What I did</dt><dd>I stopped reading the family and read each hook on its own.</dd>
+        <dt>After</dt><dd class="key">Same body, same listicle, two hooks: ROAS 0.37 and 1.68. The winner opened with "Doctors get piles too." One line, 4.5 times the return. Lifetime CPA: $32.</dd>
+        <dt>What it changed</dt><dd>Before I kill an ad, I check which first line it was running.</dd>
+      </dl>
+      <div class="split">
+        <div class="stack">
+          <p class="pull">The highest hook rate brought in the most expensive buyers.</p>
+          <p>I used to brief every ad for hook rate. Then I split my long native ads into thirds by hook rate and put the cost per purchase next to each third.</p>
+          <p>One video with a 63% hook rate sold nothing. Hook rate is the gate. CPA is the judge. I write the hook for the person who buys.</p>
+        </div>
+        <div class="chart">
+          <h4>Cost per purchase, by hook rate</h4>
+          <p class="sub">Long native ads, split in thirds by hook rate.</p>
+          <div class="rows">
+            <div class="row"><span>Top third · hook rate 29.8%</span><div class="track"><div class="bar red" style="width:70%"></div><em>$146</em></div></div>
+            <div class="row"><span>Middle third · 19.6%</span><div class="track"><div class="bar teal" style="width:24%"></div><em>$50</em></div></div>
+            <div class="row"><span>Bottom third · 13.8%</span><div class="track"><div class="bar" style="width:35%"></div><em>$73</em></div></div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- CASE 04 -->
+    <article class="case" id="case-04">
+      <div class="case-top">
+        <div>
+          <p class="mono"><b>Case 04</b> · Video ad · Health supplement · Script and editor's brief</p>
+          <h3>A competitor's top ad, rebuilt for a different product</h3>
+        </div>
+      </div>
+      <p class="measure">Somebody else's ad is a finished test. I take it apart, keep what carries it, and rebuild it for the product in front of me.</p>
+      <div class="pair">
+        <figure>
+          <figcaption><b>The ad I started from</b><span>Senzio, a balm for plantar fasciitis. A hand, a marker, 4 minutes 53. First of the brand's 513 ads by impressions.</span></figcaption>
+          <img src="img/c1-source.jpg" width="1080" height="1346" alt="Four frames of the Senzio ad: a hand drawing a foot with a marker under the words DO THIS, then HEY! STOP over an ice pack and pills.">
+        </figure>
+        <figure class="mine">
+          <figcaption><b>From my script and brief</b><span>A hemorrhoid supplement. Same format, everything drawn is new.</span></figcaption>
+          <img src="img/c1-mine.jpg" width="1080" height="1346" alt="Four frames of the rebuilt ad: a hand drawing HEMORRHOIDS KEEP COMING BACK? DO THIS, then HEY! STOP over a bathroom drawer full of tubes.">
+        </figure>
+      </div>
+      <dl class="fields">
+        <dt>What I kept</dt><dd>A real hand drawing on cream paper. The "DO THIS" opener. "HEY! STOP" over the things the buyer already owns.</dd>
+        <dt>Why those</dt><dd>A command stops the scroll. Then the buyer spots herself: she sees what is in her own drawer, and nobody has to say "if you have hemorrhoids."</dd>
+        <dt>What I changed</dt><dd>Everything that gets drawn. Their ice pack and pills became her bathroom drawer, full of tubes. The format is theirs. The words are the buyer's.</dd>
+        <dt>Result</dt><dd class="key">Sent through the quiz, the same ad got orders at less than half what they cost on the product page. The numbers are in case 01.</dd>
+      </dl>
+      <figure class="solo">
+        <img src="img/video-board.jpg" width="1500" height="751" alt="Frames from the finished ad: twelve scenes, two frames each, with timecodes.">
+        <figcaption><b>Frames from the finished ad, with timecodes</b><span>Script and brief: mine. Edit: the editor's.</span></figcaption>
+      </figure>
+      <p class="links"><a href="https://drive.google.com/file/d/12TKMT8tLPmTlLV3k-2LMs0Y-W5Le7-9o/view" target="_blank" rel="noopener">Watch the ad</a><a href="https://www.facebook.com/ads/library/?id=1458470909707978" target="_blank" rel="noopener">See theirs in the Ad Library</a></p>
+    </article>
+
+    <!-- CASE 05 -->
+    <article class="case" id="case-05">
+      <div class="case-top">
+        <div>
+          <p class="mono"><b>Case 05</b> · Video ad · Teardown, mute pass, brief</p>
+          <h3>A competitor's ad taken apart cut by cut, then the brief</h3>
+        </div>
+      </div>
+      <div class="pair wide">
+        <figure>
+          <figcaption><b>The ad I started from</b><span>Sculptique. 42 cuts in 79 seconds. The first 14 here.</span></figcaption>
+          <img src="img/c5-source.jpg" width="987" height="502" alt="Fourteen frames of the Sculptique ad: 3D renders of tissue and veins, with a tube of cream in two of them.">
+        </figure>
+        <figure class="mine">
+          <figcaption><b>Cut from my script and brief</b><span>Same 3D format, plus her drawer, the pharmacy, the trial, her life.</span></figcaption>
+          <img src="img/c5-mine.jpg" width="1170" height="505" alt="Four frames of the new ad: a hand in a drawer full of creams, a French pharmacy with a green cross, a trial chart with 70 and 40, a woman reading on a sofa.">
+        </figure>
+      </div>
+      <dl class="fields">
+        <dt>Started from</dt><dd>Sculptique goes after the same problem my product does: hemorrhoids. The concept runs on more than 1,100 of their ads. I took their 79-second version apart: 42 cuts, a new one every 1.9 seconds, none held longer than three. Apart from hands holding a tube, only 2 of the 42 cuts show a person, and neither shows a face.</dd>
+        <dt>The mute pass</dt><dd>Then I played it with the sound off and asked what the picture alone tells the buyer.</dd>
+      </dl>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th>By</th><th>Does she see</th><th>Their ad, sound off</th><th></th></tr></thead>
+          <tbody>
+            <tr><td>Second 3</td><td>that something is wrong?</td><td>Yes.</td><td><span class="verdict yes">Passes</span></td></tr>
+            <tr><td>Second 10</td><td>that this person knows?</td><td>No. Only the voice says so.</td><td><span class="verdict no">Fails</span></td></tr>
+            <tr><td>Second 30</td><td>that people like her do this?</td><td>A woman arrives at second 32, with no face and no room of her own.</td><td><span class="verdict no">Fails</span></td></tr>
+            <tr><td>The end</td><td>that it worked?</td><td>The healing shows only in the tissue. Nobody's day changes.</td><td><span class="verdict no">Fails</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <dl class="fields">
+        <dt>What I added</dt><dd class="key">Same 3D format, plus what theirs never shows. Her own drawer of creams by second five. The French pharmacy on the line about France. The trial on screen, one number at a time. Her life after: the sofa, the car. Real-life shots: 2 in theirs, about 12 in my brief.</dd>
+      </dl>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th>Script line</th><th>The shot</th><th>Why</th></tr></thead>
+          <tbody>
+            <tr><td>"Count the tubes in your drawer."</td><td>Her drawer opens, full. Her hand lines the tubes up by the sink: eight, nine, ten.</td><td>The pressure is hers, and she counts it herself.</td></tr>
+            <tr><td>"Diosmin. On the pharmacy shelf in France for decades."</td><td>A French pharmacy, green cross lit, boxes in a row.</td><td>Authority she can see, with no white coat.</td></tr>
+            <tr><td>"In a 60-day trial…"</td><td>Seventy out of a hundred, then forty, one number at a time.</td><td>A number she can read with the sound off.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="links"><a href="https://drive.google.com/file/d/1sZBMxKFocZXGkLiCcqOCCO30U6boR2Wd/view" target="_blank" rel="noopener">Watch the ad</a></p>
+    </article>
+
+    <!-- CASE 06 -->
+    <article class="case" id="case-06">
+      <div class="case-top">
+        <div>
+          <p class="mono"><b>Case 06</b> · Research · Review mining</p>
+          <h3>A one-star Amazon review, turned into a line of script</h3>
+        </div>
+      </div>
+      <div class="quotes">
+        <div class="q"><b>What the buyer wrote · a one-star review of Preparation H</b><p>"I don't know who named this stuff Preparation H, but I'm convinced the H stands for HOPELESS."</p></div>
+        <div class="arrow" aria-hidden="true">→</div>
+        <div class="q mine"><b>What I wrote · line 17 of a video ad script</b><p>"One woman said the H in Preparation H must stand for hopeless."</p></div>
+      </div>
+      <p class="measure">I find the pain in reviews of what the buyer already bought, and move it into the script almost untouched.</p>
+    </article>
+  </div>
+</section>
+
+<section id="script">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">The script</p>
+      <h2>Every line has a job. Here is one script with the jobs marked.</h2>
+      <p>A VSL for cold traffic: UK, women over 55 who have only ever used creams. 1,799 words, 22 sections, 92 marked elements in 11 colors. The section structure is borrowed from another brand's in-feed VSL. The words are not: they come from forum posts by the women it is written for.</p>
+      <p>On the left, the script. On the right, in the same color, what the marked words are there to do. Below are lines from nine of the 22 sections.</p>
+    </div>
+
+    <div class="legend" aria-label="Color legend, with how many times each element appears in the script">
+      <span class="c-loop">Open loop <b>8</b></span>
+      <span class="c-voc">The customer's own words <b>9</b></span>
+      <span class="c-mech">Mechanism, mirror, metaphor <b>18</b></span>
+      <span class="c-mind">Mind reading, objection met early <b>10</b></span>
+      <span class="c-abs">Absolution: it was never you <b>7</b></span>
+      <span class="c-pre">Presupposition <b>8</b></span>
+      <span class="c-cmd">Embedded command <b>7</b></span>
+      <span class="c-vague">False ignorance, vagueness <b>4</b></span>
+      <span class="c-proof">Proof, numbers, authority <b>9</b></span>
+      <span class="c-id">Identity and life after <b>8</b></span>
+      <span class="c-risk">Risk removed, real urgency <b>4</b></span>
+    </div>
+
+    <table class="script">
+      <thead><tr><th>The script</th><th>What the marked words do</th></tr></thead>
+      <tbody>
+        <tr class="sec"><td colspan="2">Section 1 of 22 · Hook</td></tr>
+        <tr>
+          <td><mark class="c-loop">If the cream works every time, why do you keep needing it?</mark></td>
+          <td class="why"><p class="c-loop"><b>Open loop.</b> A question with no answer until she keeps watching. It also agrees with her: the cream works.</p></td>
+        </tr>
+        <tr>
+          <td><mark class="c-voc">Three small signs</mark> the cream has been <mark class="c-mech">working on the wrong side</mark>.</td>
+          <td class="why"><p class="c-voc"><b>Her own words.</b> A list of signs is a self-test. Whoever spots two has picked herself.</p><p class="c-mech"><b>Mechanism.</b> The seed is planted in line two: "the wrong side."</p></td>
+        </tr>
+        <tr>
+          <td>One. It settles in a week or two. Then it's back. <mark class="c-voc">For no reason you can find.</mark></td>
+          <td class="why"><p class="c-voc"><b>Her own words.</b> Almost word for word from a forum post: "for no obvious reason." She feels read.</p></td>
+        </tr>
+
+        <tr class="sec"><td colspan="2">Section 2 · The big promise</td></tr>
+        <tr>
+          <td><mark class="c-vague">I don't know which of those three you spotted first.</mark></td>
+          <td class="why"><p class="c-vague"><b>False ignorance.</b> Whether she spotted one is no longer the question. Only which came first.</p></td>
+        </tr>
+        <tr>
+          <td><mark class="c-mind">It doesn't matter which tube is in your drawer.</mark> The one from the chemist. The stronger one. The one the doctor wrote out.</td>
+          <td class="why"><p class="c-mind"><b>Objection met early.</b> It removes "my case is different" before she thinks it.</p></td>
+        </tr>
+        <tr>
+          <td>And <mark class="c-loop">before we're done, I'm going to ask you one question about that tube. Just one.</mark></td>
+          <td class="why"><p class="c-loop"><b>Open loop.</b> Loop one opens. It closes only after the cause: a reason to stay.</p></td>
+        </tr>
+
+        <tr class="sec"><td colspan="2">Section 3 · The unlikely expert</td></tr>
+        <tr>
+          <td><mark class="c-id">I'm not a doctor. I'm a woman with a bathroom drawer.</mark></td>
+          <td class="why"><p class="c-id"><b>Identity.</b> "Someone like me." This buyer trusts a peer before a white coat.</p></td>
+        </tr>
+        <tr>
+          <td>When I couldn't sit through Sunday dinner, <mark class="c-voc">I told my husband it was my back.</mark></td>
+          <td class="why"><p class="c-voc"><b>Her own words.</b> The cover story they really tell. Shame, without the word shame.</p></td>
+        </tr>
+
+        <tr class="sec"><td colspan="2">Section 4 · The reframe</td></tr>
+        <tr>
+          <td>Let me start with what you already know. <mark class="c-abs">Because you're right.</mark></td>
+          <td class="why"><p class="c-abs"><b>Absolution.</b> First she is told she is right. Then the missing piece is added.</p></td>
+        </tr>
+        <tr>
+          <td><mark class="c-abs">It was never you.</mark></td>
+          <td class="why"><p class="c-abs"><b>Absolution.</b> The line that lifts the blame. It clears her, not the cream.</p></td>
+        </tr>
+
+        <tr class="sec"><td colspan="2">Sections 5 and 6 · The root cause</td></tr>
+        <tr>
+          <td><mark class="c-mech">Every pile has two sides.</mark></td>
+          <td class="why"><p class="c-mech"><b>Mechanism.</b> The whole mechanism in five words. She can repeat it to a friend.</p></td>
+        </tr>
+        <tr>
+          <td><mark class="c-loop">Because the word nobody said to me was vein.</mark></td>
+          <td class="why"><p class="c-loop"><b>Loop closed.</b> The reward for staying.</p></td>
+        </tr>
+        <tr>
+          <td><mark class="c-mech">Think of a smoke alarm.</mark> You can take the battery out. The noise stops. Lovely. The fire is still in the kitchen.</td>
+          <td class="why"><p class="c-mech"><b>Metaphor.</b> One metaphor, from her own kitchen. The noise stops, the fire stays.</p></td>
+        </tr>
+        <tr>
+          <td><mark class="c-mech">I call it the Wrong-Side Fix. Right problem. Wrong side.</mark></td>
+          <td class="why"><p class="c-mech"><b>Mechanism.</b> The cause gets a name. A name turns an idea into a real thing.</p></td>
+        </tr>
+
+        <tr class="sec"><td colspan="2">Section 10 · How it works</td></tr>
+        <tr>
+          <td>Most people <mark class="c-cmd">feel the difference in a few days</mark>. <mark class="c-proof">It does need steady use to hold.</mark></td>
+          <td class="why"><p class="c-cmd"><b>Embedded command</b> inside an ordinary sentence.</p><p class="c-proof"><b>Proof.</b> A limit admitted straight away makes the promise believable.</p></td>
+        </tr>
+        <tr>
+          <td>…over sixty days, at this daily dose, <mark class="c-proof">pain got better in 98 people out of 100. On the dummy pill, 47.</mark></td>
+          <td class="why"><p class="c-proof"><b>Proof.</b> Exact numbers in kitchen words: "dummy pill," not "placebo."</p></td>
+        </tr>
+
+        <tr class="sec"><td colspan="2">Section 21 · The guarantee</td></tr>
+        <tr>
+          <td>And you may be thinking, <mark class="c-mind">what if it does nothing for me?</mark></td>
+          <td class="why"><p class="c-mind"><b>Mind reading.</b> The biggest objection, said by the narrator before the viewer can.</p></td>
+        </tr>
+        <tr>
+          <td><mark class="c-risk">You get 99 days. Even if the bottles are empty.</mark></td>
+          <td class="why"><p class="c-risk"><b>Risk removed.</b> The risk moves to the seller.</p></td>
+        </tr>
+
+        <tr class="sec"><td colspan="2">Section 22 · The close</td></tr>
+        <tr>
+          <td><mark class="c-vague">I don't know how clearly you can already picture a morning, a few days from now</mark>, when you <mark class="c-cmd">notice it's quieter</mark>.</td>
+          <td class="why"><p class="c-vague"><b>False ignorance.</b> The picture is already there. Only how sharp it is is in question.</p><p class="c-cmd"><b>Embedded command.</b></p></td>
+        </tr>
+        <tr>
+          <td><mark class="c-pre">One day you'll look back on this as the afternoon it changed.</mark></td>
+          <td class="why"><p class="c-pre"><b>Presupposition.</b> She looks back from the future. The decision is taken as made.</p></td>
+        </tr>
+        <tr>
+          <td>You can simply <mark class="c-cmd">allow yourself to try it</mark>.</td>
+          <td class="why"><p class="c-cmd"><b>Embedded command.</b> Permission, not an order.</p></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="split" style="margin-top:44px">
+      <p class="pull">A line with no job gets cut.</p>
+      <div class="stack">
+        <p>That is why I mark the script. If a sentence moves no belief, closes no objection and carries no proof, it is there for me, not for the buyer.</p>
+        <p>The voice and the editor read the same sheet, so they know which words can't be trimmed. And when the ad wins or loses, I know which elements were in it.</p>
+        <p>Every piece of copy I write now ships with this sheet: one row per sentence, the belief it moves, the technique, and where it came from. Then a second reader who didn't write it scores it before it goes out.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="brief">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">The briefs</p>
+      <h2>The editor gets five sheets. Here is each one, and why it exists.</h2>
+      <p>I don't edit. I write the script and everything the editor cuts from. An editor who gets only a script fills the gaps with stock footage, a zoom and a whoosh. So I write the gaps too.</p>
+    </div>
+
+    <!-- SHEET 01 -->
+    <article class="sheet">
+      <div class="sheet-top">
+        <div>
+          <p class="mono"><b>Sheet 01</b> · From a real brief · a four-minute "sixty days" ad, US, written for a man of 65 to 70</p>
+          <h3>The hook sheet</h3>
+        </div>
+        <p class="whybox"><b>Why</b>The hook is the first ten seconds, not the first sentence. So every hook gets its own first frame and its own first scene. Same body underneath, and the hook becomes a variable I can test alone.</p>
+      </div>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th>Hook</th><th>First frame · 0 to 2 s</th><th>2 to 7 s</th><th>On screen</th></tr></thead>
+          <tbody>
+            <tr><td><b>The experiment</b></td><td>From above: a bathroom drawer full of used tubes. On top, a spiral of orange peel. A hand lifts it.</td><td>The hand sets the peel on the breakfast table. Two capsules drop into the palm. Counter: DAY 1 / 60.</td><td class="os">HEMORRHOIDS KEEP COMING BACK?</td></tr>
+            <tr><td><b>The drawer</b></td><td>His point of view: his hand opens the drawer and the tubes roll forward. Many, squeezed flat.</td><td>The hand stops over a tube and doesn't take it. Cut to two capsules beside the plate. Counter: DAY 1 / 60.</td><td class="os">A DRAWER FULL OF CREAM.</td></tr>
+            <tr><td><b>Japan</b></td><td>Macro: old hands open a wooden drawer in a traditional Japanese pharmacy. Inside, dried mandarin peel.</td><td>The peel in a ceramic bowl. Hard cut to a green pharmacy cross in Europe. Two capsules in his palm.</td><td class="os">IN JAPAN, THIS PEEL IS MEDICINE.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- SHEET 02 -->
+    <article class="sheet">
+      <div class="sheet-top">
+        <div>
+          <p class="mono"><b>Sheet 02</b> · Same brief · 8 of its 35 rows</p>
+          <h3>The shot list, one row for every line of script</h3>
+        </div>
+        <p class="whybox"><b>Why</b>If she can see it, she doesn't have to believe it. So every claim is shown, or it comes out of the picture. And the pain is never a symptom on screen: it is what the problem did to his day.</p>
+      </div>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th>Script line</th><th>World</th><th>What you see</th><th>Why this shot</th></tr></thead>
+          <tbody>
+            <tr><td>"No cooling. No numbing… This isn't a cream."</td><td>Objects on white</td><td>Tube, wipe, suppository: one per word, each slides out of frame. Then the capsule, alone.</td><td>One-second cuts. The list is felt, not read.</td></tr>
+            <tr><td>"It goes in through the blood…"</td><td>3D on black</td><td>The capsule, gold particles in the blood, reaching the leaking wall. Top left, the cream stays on the skin.</td><td>The one long hold. Something changes inside the shot.</td></tr>
+            <tr><td>"…living with it was never the only plan…"</td><td>His house</td><td>He stands at the back of the room while everyone else sits at the table.</td><td>Pain shown as what it took from him.</td></tr>
+            <tr><td>"After a few days, the ache in the chair…"</td><td>His house</td><td>Counter: DAY 4. His point of view: his hand sets the donut cushion on the truck seat.</td><td>The pressure shot.</td></tr>
+            <tr><td>"It's hard to remember the last time they checked the toilet paper."</td><td>His house</td><td>His point of view: the hand flushes without looking and switches off the light.</td><td>The pain shot, reversed.</td></tr>
+            <tr><td>"Hemorrhoids aren't deciding where they sit, how far they drive…"</td><td>His house</td><td>The truck on the highway, the cushion on the passenger seat. Then the church pew: his wife glances sideways and smiles.</td><td>Somebody notices. That is the proof.</td></tr>
+            <tr><td>"In a sixty-day trial… seven out of ten… four."</td><td>Data</td><td>A hundred small figures. On the left, in grey, 70 turn red. On the right, next to the bottle, 40.</td><td>A number she can count with the sound off.</td></tr>
+            <tr><td>"Don't wait for the next flare-up. Tap below…"</td><td>His house</td><td>An arrow for one second. Last frame: him on the bleachers with his grandson, his wife beside him.</td><td>It ends on the peak, not on the button.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="rules">
+        <li><b>No shot twice.</b> The drawer appears four times, each time from a new angle.</li>
+        <li><b>No shot over three seconds</b> unless something changes inside it.</li>
+        <li><b>The product sits inside a scene:</b> by the coffee maker, on a shelf, in a hand. Never pasted on top.</li>
+        <li><b>The world changes at every block:</b> his house, 3D, objects on white, the origin, data. That is how attention is re-fired, with a picture.</li>
+      </ul>
+    </article>
+
+    <!-- SHEET 03 -->
+    <article class="sheet">
+      <div class="sheet-top">
+        <div>
+          <p class="mono"><b>Sheet 03</b> · From a real brief · a surgeon ad, "The Call"</p>
+          <h3>Four lines, then the sound goes off</h3>
+        </div>
+        <p class="whybox"><b>Why</b>A viewer checks an ad in a fixed order: does this deserve my attention, does this person know, is this for people like me, how does it feel (FATE, Chase Hughes's behavior model). Four lines under every script tell the editor where each answer is on screen.</p>
+      </div>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th></th><th>The rule</th><th>In the brief</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="k">F<small>Focus</small></td>
+              <td>The first frame, and where the picture re-fires attention. With images, never with words. A face about to speak kills the hook: she's seen forty of those today.</td>
+              <td>The first frame is not the surgeon's face. A test report with a green tick on the bathroom shelf and, next to it, a square of toilet paper with one red dot.</td>
+            </tr>
+            <tr>
+              <td class="k">A<small>Authority</small></td>
+              <td>Why the speaker reads as the expert before the first word. Not the white coat. The competence you can see: the hands doing the work.</td>
+              <td>Another doctor phones him to ask what he prescribed, and at the end writes it down.</td>
+            </tr>
+            <tr>
+              <td class="k">T<small>Tribe</small></td>
+              <td>Whose room this is, and who in the frame notices the change. A review screenshot is text. A daughter who stops mid-sentence is proof.</td>
+              <td>The rooms are the buyer's: his bathroom, his truck cab, his kitchen table. The one who notices the change is his wife.</td>
+            </tr>
+            <tr>
+              <td class="k">E<small>Emotion</small></td>
+              <td>The shot of the pressure and the shot of the relief. Last, not first: without the first three, the feeling doesn't stick to the product.</td>
+              <td>Pressure: he checks the paper before he flushes. Relief: the same shot reversed. He flushes without looking and walks out. The ad ends there.</td>
+            </tr>
+            <tr>
+              <td class="k">×<small>Mute pass</small></td>
+              <td>At seconds 3, 10 and 30: sound off, captions covered. Does she see that something is wrong, that this person knows, that people like her do this, that it worked? If not, the ad goes back before it gets a dollar.</td>
+              <td>Second 3: something is wrong. Second 10: this man knows. Second 30: a trucker like me, with a pocket calendar full of red circles. End: one red circle in the whole month.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- SHEET 04 -->
+    <article class="sheet">
+      <div class="sheet-top">
+        <div>
+          <p class="mono"><b>Sheet 04</b> · Same "sixty days" brief</p>
+          <h3>The voice sheet</h3>
+        </div>
+        <p class="whybox"><b>Why</b>Nobody speaks to camera in this ad, so the voice is the authority. Slow and calm reads as the one who knows. Every line gets a tone and the pauses are written in, so nobody trims them to save a second.</p>
+      </div>
+      <div class="voice">
+        <p><i>flat, simple</i> After the first morning, they feel nothing.</p>
+        <p><i>matter-of-fact, brisk</i> No cooling. No numbing. Nothing to apply, nothing to insert. <i>slower</i> That's the point. This isn't a cream.</p>
+        <p><i>gentle, reassuring</i> So it was never them. <i>brisk</i> Not the fiber, not the water, not their age.</p>
+        <p><i>slight curiosity</i> After a month, something strange happens. <i>pause</i> <i>quiet</i> Nothing.</p>
+      </div>
+    </article>
+
+    <!-- SHEET 05 -->
+    <article class="sheet">
+      <div class="sheet-top">
+        <div>
+          <p class="mono"><b>Sheet 05</b> · From a real brief · a surgeon ad, 190 seconds</p>
+          <h3>The attention and sound plan</h3>
+        </div>
+        <p class="whybox"><b>Why</b>Held doesn't mean sold. An effect goes in only if it helps her understand or believe something. So attention is re-fired by what is in the picture: a cut on movement, a new room, an object put in a hand, a silence after a heavy line.</p>
+      </div>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th>Block</th><th>Cuts</th><th>Longest stretch without a cut</th><th>What re-fires attention</th></tr></thead>
+          <tbody>
+            <tr><td>Hook · 0 to 6 s</td><td>5</td><td>2.0 s</td><td>A scalpel set down, metal on steel in the pause, a glove pulled off.</td></tr>
+            <tr><td>The mirror · 16 to 35 s</td><td>10</td><td>2.95 s</td><td>Four rooms of her own house, then an object in the surgeon's hand.</td></tr>
+            <tr><td>The process · 116 to 147 s</td><td>16</td><td>2.4 s</td><td>The drip slows. 1.26 seconds of silence. Then the music opens, once.</td></tr>
+            <tr><td>The close · 173 to 190 s</td><td>7</td><td>3.4 s</td><td>The pain scenes again, reversed.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="rules">
+        <li><b>No whoosh, no punch-in zoom, no white flash.</b> They read as "ad." The speaker has to read as calm.</li>
+        <li><b>Sounds fall in the pauses,</b> never over a line. Only sounds of things in the frame.</li>
+        <li><b>The voice is never cut to speed it up.</b> The picture fits the voice.</li>
+        <li><b>For a long VSL the plan goes by act:</b> cold light in the first act, daylight in the second, a warm morning in the third. Music always under the voice. Two written silences, one of them on the word "vein."</li>
+      </ul>
+    </article>
+
+    <div class="split" style="margin-top:44px">
+      <p class="pull">The teardown now runs on a Claude skill I built.</p>
+      <div class="stack">
+        <p>A reference ad goes in. The shot-by-shot breakdown and the mute pass come out, then a FATE brief for my script. I correct it, and the editor cuts from it.</p>
+        <p>Case 05 is that teardown and brief, on a real ad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">Method</p>
+      <h2>What I use at each step, and what comes out of it.</h2>
+      <p>None of this is mine. It is direct response, learned from the people who wrote it down and then tested on my own ads. Where their rule and my data disagree, my data wins.</p>
+    </div>
+    <div class="scroll">
+      <table class="tbl method">
+        <thead><tr><th></th><th>Step</th><th>What I use</th><th>What comes out</th></tr></thead>
+        <tbody>
+          <tr>
+            <td class="k">01</td>
+            <td><b>Research</b></td>
+            <td>Voice of customer: reviews, forum threads and ad comments, read in full and sorted into avatars, beliefs, objections and exact phrases. Awareness and sophistication (Eugene Schwartz). RMBC as the order of work: research, mechanism, brief, copy (Stefan Georgi).</td>
+            <td>69,036 customer texts for a hemorrhoid supplement. 77,353 for a pain-relief belt.</td>
+          </tr>
+          <tr>
+            <td class="k">02</td>
+            <td><b>Mechanism</b></td>
+            <td>One cause, one picture, one name. The mechanism of the problem and its twin, the mechanism of the solution. A test: can the buyer repeat it to a friend?</td>
+            <td>One line that runs through the ad, the advertorial and the product page.</td>
+          </tr>
+          <tr>
+            <td class="k">03</td>
+            <td><b>Angles and hooks</b></td>
+            <td>One belief per ad. Structure taken from a proven winner, never the words. A first frame built to be looked at: an object out of place, a body in trouble, movement. Several hooks on one body.</td>
+            <td>A set of hooks for each body, so a good body is never killed for a bad first line.</td>
+          </tr>
+          <tr>
+            <td class="k">04</td>
+            <td><b>Script</b></td>
+            <td>Persuasion at the level of the sentence: open loops, the customer's own words, presuppositions, embedded commands, false ignorance, pacing and future pacing, absolution, objections met before they form, identity, risk reversal. The proof sits next to the promise.</td>
+            <td>The script, with every element marked and what it is there to do.</td>
+          </tr>
+          <tr>
+            <td class="k">05</td>
+            <td><b>Brief</b></td>
+            <td>FATE: focus, authority, tribe, emotion (Chase Hughes). Show it, or cut it from the picture. The mute pass at seconds 3, 10 and 30. A teardown of the reference ad, cut by cut.</td>
+            <td>Hook sheet, shot list, FATE lines, voice sheet, attention and sound plan.</td>
+          </tr>
+          <tr>
+            <td class="k">06</td>
+            <td><b>Check</b></td>
+            <td>A script that checks every figure and quote against its source. A second reader who didn't write the piece. Two scorecards, built from Gary Bencivenga and Clayton Makepeace. I act out every instruction the copy gives, as the buyer.</td>
+            <td>Critiques with a source, fixed before anything is produced.</td>
+          </tr>
+          <tr>
+            <td class="k">07</td>
+            <td><b>The page</b></td>
+            <td>The page is part of the creative: I choose which ad goes to which door. Quiz, listicle, advertorial, product page, upsell. The same mechanism line on each.</td>
+            <td>A funnel where the buyer meets one idea three times.</td>
+          </tr>
+          <tr>
+            <td class="k">08</td>
+            <td><b>The read</b></td>
+            <td>Four tags on every ad: body, hook, image, page. Hook rate is the gate, cost per purchase is the judge. Retention curves on the VSLs. Quiz answers matched to orders. Session recordings.</td>
+            <td>A result traced to one variable. A loser gets an autopsy before it is cut.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tools"><b>Tools</b>Claude, with skills I built for research sorting, teardowns, copy checks and review · Meta Ads Manager and the Ad Library · Vantage for ad intelligence · Microsoft Clarity · Frame.io for review with the editor · Klaviyo</p>
+  </div>
+</section>
+
+<section id="ads">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">Static and native ads</p>
+      <h2>One static, one belief.</h2>
+      <p>A native image is a scene the buyer has lived, with no product in it. The structure comes from a proven winner, taken apart line by line. The words come from our customers.</p>
+    </div>
+    <div class="block">
+      <div class="cards3">
+        <div class="card">
+          <img src="img/ad-1.jpg" width="721" height="900" alt="Static ad: READ THE BACK OF THE BOTTLE, two bottles side by side, one marked wrong ratio.">
+          <b>Static · one belief: the ratio</b>
+          <p>"Read the back of the bottle" moves one belief: most bottles carry the wrong ratio.</p>
+          <p class="res">ROAS 1.82 · $33 per purchase (the ad, both statics)</p>
+        </div>
+        <div class="card">
+          <img src="img/ad-2.jpg" width="720" height="900" alt="Static ad: TOLD IT'S JUST PILES? JUST IS NOT A PLAN. THIS IS. Four drawings on the left, the bottle on the right.">
+          <b>Static · "just" is not a plan</b>
+          <p>Same ad, second static. It moves another belief: a diagnosis is not a treatment.</p>
+        </div>
+        <div class="card">
+          <img src="img/ad-3.jpg" width="720" height="901" alt="Native ad image: the cab of a van, a donut cushion on the seat, a bag of creams and a clinic letter.">
+          <b>Native image · a scene, no product</b>
+          <p>A van seat, a donut cushion, a bag of creams, a letter from the clinic. The reader recognizes his own morning before he reads a word.</p>
+          <p class="res">$36 per purchase</p>
+        </div>
+      </div>
+      <div class="split">
+        <div class="stack">
+          <p class="pull">Twenty statics, each written to a person the quiz answers describe.</p>
+          <p>Each one takes a person from the quiz answers and moves one belief.</p>
+          <p class="links"><a href="https://drive.google.com/file/d/1EHAFX8y7o-9OT8IaV6qxDJJgjvuwcvmS/view" target="_blank" rel="noopener">Open the twenty statics full size</a><a href="https://drive.google.com/file/d/1wYT5ITPy8QuBsJ4oXUf2I-rnex2n5Xgs/view" target="_blank" rel="noopener">Open the three ads full size</a></p>
+        </div>
+        <div class="shot"><img src="img/statics-20.jpg" width="1400" height="1395" alt="A grid of twenty static ads for the same supplement, each with a different headline and layout."></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pages">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">The page the ad lands on</p>
+      <h2>The page is part of the creative.</h2>
+      <p>I write the quiz, the listicle, the advertorial, the product page and the upsell, and I choose which ad goes to which. Every one below is live. Click to open it.</p>
+    </div>
+    <div class="block">
+      <div class="pages">
+        <a class="pg" href="https://try.vitalrems.com/us-quiz" target="_blank" rel="noopener"><img src="img/page-us-quiz.jpg" width="560" height="840" alt="The quiz: 60-second check, first question, how old are you."><b>Quiz ↗</b></a>
+        <a class="pg" href="https://try.vitalrems.com/us-still-bleeding" target="_blank" rel="noopener"><img src="img/page-us-still-bleeding.jpg" width="560" height="840" alt="The listicle: Had the tests. Told it's just hemorrhoids. Still bleeding? Here are the 7 reasons why."><b>Listicle ↗</b></a>
+        <a class="pg" href="https://try.vitalrems.com/us-why-it-comes-back" target="_blank" rel="noopener"><img src="img/page-us-why-it-comes-back.jpg" width="560" height="840" alt="The advertorial, written in the voice of a colorectal surgeon."><b>Advertorial ↗</b></a>
+        <a class="pg" href="https://try.vitalrems.com/us-pdp" target="_blank" rel="noopener"><img src="img/page-us-pdp.jpg" width="560" height="840" alt="The product page."><b>Product page ↗</b></a>
+        <a class="pg" href="https://try.vitalrems.com/us-upsell-4" target="_blank" rel="noopener"><img src="img/page-us-upsell-4.jpg" width="560" height="840" alt="The upsell page with the 7:37 VSL."><b>Upsell VSL ↗</b></a>
+      </div>
+      <div class="split">
+        <p class="pull">Every cream works on the skin side. The problem sits on the blood side, where no cream reaches.</p>
+        <div class="stack">
+          <p>That is the mechanism, and the same line runs through the video ad, the advertorial and the product page. The buyer meets one idea three times.</p>
+          <p>Also in the funnel: abandoned-checkout emails, the discount pop-up, order bump and downsell copy.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="range">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">Other categories</p>
+      <h2>Same method, different buyer.</h2>
+    </div>
+    <div class="cards3 duo">
+      <div class="card">
+        <img src="img/range-fashion.jpg" width="720" height="900" alt="Fashion static: a woman in a burgundy velvet blazer. The jacket that makes the old black pants look new.">
+        <b>Women's fashion, 50+</b>
+        <p>"The jacket that makes the old black pants look new." Product static, US.</p>
+      </div>
+      <div class="card">
+        <img src="img/range-pain.jpg" width="900" height="900" alt="Pain relief static: Everything you tried put it back. Nothing held it there. A list of crossed-out treatments.">
+        <b>Pain relief, pre-launch</b>
+        <p>Research first: 77,353 customer texts. Then the quiz, the product page and the first eight statics.</p>
+      </div>
+    </div>
+    <p class="covered">Brand names covered on these two.</p>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">Before you DM</p>
+      <h2>This page, next to the usual portfolio.</h2>
+      <p>I read the best creative strategist portfolios I could find before I rebuilt mine. This is what most of them show, and what I decided to show instead.</p>
+    </div>
+    <div class="scroll">
+      <table class="tbl versus">
+        <thead><tr><th></th><th>The usual portfolio</th><th>This page</th></tr></thead>
+        <tbody>
+          <tr><td><b>Proof</b></td><td>"$5M in ad spend managed." A client's budget.</td><td>Cost per order, ROAS and take rate, before and after. My own money.</td></tr>
+          <tr><td><b>The work</b></td><td>A wall of finished ads.</td><td>Every piece next to the ad, the review or the lost test it started from.</td></tr>
+          <tr><td><b>The role</b></td><td>"I made this," on a video an editor cut.</td><td>Script and brief: mine. Edit: the editor's. Said on every piece.</td></tr>
+          <tr><td><b>The script</b></td><td>A link to a doc.</td><td>One script with 92 elements marked, and what each one is there to do.</td></tr>
+          <tr><td><b>The brief</b></td><td>"I write briefs."</td><td>The five sheets, with rows from real briefs and the reason for each.</td></tr>
+          <tr><td><b>What lost</b></td><td>Not shown.</td><td>A hook at ROAS 0.37. An upsell VSL 3% of buyers took. Refunds on the 12-packs.</td></tr>
+          <tr><td><b>The page</b></td><td>Somebody else's job.</td><td>Quiz, listicle, advertorial, product page and upsell, all live and linked.</td></tr>
+          <tr><td><b>The offer</b></td><td>"Let's chat."</td><td>Three concepts for your product by tomorrow, each with its brief.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="block">
+      <h2>Tell me which product. You'll have three concepts by tomorrow.</h2>
+      <p>Each one comes with its FATE brief, ready for your editor. Happy to jump on a call whenever you want.</p>
+      <div class="cta" style="display:flex; gap:18px; align-items:center; flex-wrap:wrap">
+        <a class="btn" href="https://x.com/ecomtonyy" target="_blank" rel="noopener">DM me on X</a>
+        <span class="handle">x.com/ecomtonyy · @ecomtonyy</span>
+      </div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">Antonio Del Mese · Creative strategist · Malta, remote, US hours</div></footer>
+
+</body>
+</html>
