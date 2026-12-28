@@ -311,6 +311,21 @@ footer { background: var(--ink); color: #8c949c; font-family: var(--mono); font-
   .row { grid-template-columns: 1fr; gap: 4px; }
   .stat b { font-size: 2rem; }
 }
+/*videos*/
+.fgroup { font-size: 1.5rem; margin: 34px 0 0; padding-top: 14px; border-top: 2px solid var(--ink); }
+.fgroup:first-child { margin-top: 0; }
+.folds { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px 20px; }
+.fold { display: block; text-decoration: none; position: relative; padding-top: 9px; }
+.fold .tab { position: absolute; top: 0; left: 0; width: 42%; height: 10px; background: var(--ink); }
+.fold .thumb { display: block; background: var(--wash); border: 1px solid var(--ink); border-top-width: 3px; aspect-ratio: 4/5; overflow: hidden; }
+.fold .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.fold b { display: block; margin-top: 10px; font-weight: 600; font-size: 16px; line-height: 1.25; }
+.fold small { display: block; margin-top: 4px; font-size: 13.5px; line-height: 1.35; color: var(--muted); }
+.fold:hover b { color: var(--red); }
+.fold:hover .tab { background: var(--red); }
+@media (max-width: 900px) { .folds { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .folds { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x proximity; margin: 0 -24px; padding: 0 24px 10px; scroll-padding-left: 24px; } .fold { flex: 0 0 42%; scroll-snap-align: start; } }
+/*/videos*/
 </style>
 </head>
 <body>
@@ -325,6 +340,7 @@ footer { background: var(--ink); color: #8c949c; font-family: var(--mono); font-
       <li><a href="#script">Script</a></li>
       <li><a href="#brief">Briefs</a></li>
       <li><a href="#method">Method</a></li>
+      <li><a href="#videos">Video ads</a></li>
       <li><a href="#ads">Ads</a></li>
       <li><a href="#pages">Pages</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -993,6 +1009,64 @@ footer { background: var(--ink); color: #8c949c; font-family: var(--mono); font-
   </div>
 </section>
 
+<!--videos--><section id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">Video ads</p>
+      <h2>Every video, with the brief it came from.</h2>
+      <p>One folder per video. Inside: every version and format of it, the brief, the hooks, the full script and the direction for the editor. Some sold. Some didn't. They're all here.</p>
+      <p>Script and brief: mine. Edit: the editor's.</p>
+      <p class="links"><a href="ads/">See where each ad sends the click, and what it cost</a></p>
+    </div>
+    <div class="block fblock">
+      <h3 class="fgroup">Hand-drawn, 3D and cartoon</h3>
+      <div class="folds">
+        <a class="fold" href="video/vsl02us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/vsl02us-a.jpg" width="480" height="600" loading="lazy" alt=""></span><b>Stop reaching for these, US version</b><small>1 video + brief · 4:5</small></a>
+        <a class="fold" href="video/vsl02r/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/vsl02r-h0.jpg" width="480" height="600" loading="lazy" alt=""></span><b>So you&#x27;re telling me...</b><small>1 video + brief · 4:5</small></a>
+        <a class="fold" href="video/vsl02uk/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/vsl02uk-a.jpg" width="480" height="600" loading="lazy" alt=""></span><b>Stop reaching for these</b><small>1 video + brief · 4:5</small></a>
+        <a class="fold" href="video/vsl02sc/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/vsl02sc-sc3.jpg" width="480" height="600" loading="lazy" alt=""></span><b>What stage are your hemorrhoids?</b><small>1 video + brief · 4:5</small></a>
+        <a class="fold" href="video/an01us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/an01us-ha.jpg" width="480" height="854" loading="lazy" alt=""></span><b>Why your hemorrhoids keep coming back</b><small>3 videos + brief · 9:16</small></a>
+        <a class="fold" href="video/vsl03us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/vsl03us-v1.jpg" width="480" height="854" loading="lazy" alt=""></span><b>What every pharmacist wishes you knew</b><small>1 video + brief · 9:16</small></a>
+        <a class="fold" href="video/st01/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/st01-4x5.jpg" width="480" height="854" loading="lazy" alt=""></span><b>Piles take your joy in four stages</b><small>1 video + brief · 9:16</small></a>
+      </div>
+      <h3 class="fgroup">Doctor on camera</h3>
+      <div class="folds">
+        <a class="fold" href="video/jw01us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/jw01us-h1.jpg" width="480" height="854" loading="lazy" alt=""></span><b>Do something on the days they&#x27;re gone</b><small>2 videos + brief · 9:16</small></a>
+        <a class="fold" href="video/jw02us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/jw02us-h1.jpg" width="480" height="854" loading="lazy" alt=""></span><b>A surgeon rates your drawer of creams</b><small>2 videos + brief · 9:16</small></a>
+        <a class="fold" href="video/jw03us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/jw03us-h1.jpg" width="480" height="854" loading="lazy" alt=""></span><b>The Call: clean scope, still bleeding</b><small>1 video + brief · 9:16</small></a>
+        <a class="fold" href="video/jw04us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/jw04us-a.jpg" width="480" height="854" loading="lazy" alt=""></span><b>You SHOULD be taking diosmin</b><small>1 video + brief · 9:16</small></a>
+        <a class="fold" href="video/ns01us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/ns01us-ha.jpg" width="480" height="854" loading="lazy" alt=""></span><b>Get rid of hemorrhoids without surgery?</b><small>3 videos + brief · 9:16</small></a>
+        <a class="fold" href="video/jp01us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/jp01us-h1.jpg" width="480" height="854" loading="lazy" alt=""></span><b>In Japan, nobody is handed a drawer</b><small>4 videos + brief · 9:16</small></a>
+        <a class="fold" href="video/n6y/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/n6y-ha.jpg" width="480" height="854" loading="lazy" alt=""></span><b>Doctors get hemorrhoids too</b><small>1 video + brief · 9:16</small></a>
+      </div>
+      <h3 class="fgroup">One person talking</h3>
+      <div class="folds">
+        <a class="fold" href="video/n52y/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/n52y-h01.jpg" width="480" height="854" loading="lazy" alt=""></span><b>Please stop buying hemorrhoid cream</b><small>1 video + brief · 9:16</small></a>
+        <a class="fold" href="video/vt01us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/vt01us-b2-h2.jpg" width="480" height="854" loading="lazy" alt=""></span><b>My wife stopped wanting sex</b><small>1 video + brief · 9:16</small></a>
+        <a class="fold" href="video/n34y/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/n34y-h4.jpg" width="480" height="854" loading="lazy" alt=""></span><b>Don&#x27;t sit on it like I did, son</b><small>1 video + brief · 9:16</small></a>
+        <a class="fold" href="video/n34yuk/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/n34yuk-v1.jpg" width="480" height="600" loading="lazy" alt=""></span><b>Don&#x27;t sit on it</b><small>1 video + brief · 4:5</small></a>
+        <a class="fold" href="video/nk01us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/nk01us-h1.jpg" width="480" height="854" loading="lazy" alt=""></span><b>Nobody knew</b><small>1 video + brief · 9:16</small></a>
+        <a class="fold" href="video/nc01us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/nc01us-h0.jpg" width="480" height="854" loading="lazy" alt=""></span><b>If your hemorrhoids keep coming back</b><small>3 videos + brief · 9:16</small></a>
+      </div>
+      <h3 class="fgroup">Short films</h3>
+      <div class="folds">
+        <a class="fold" href="video/d02us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/d02us-ha1.jpg" width="480" height="854" loading="lazy" alt=""></span><b>The hallway camera</b><small>1 video + brief · 9:16</small></a>
+        <a class="fold" href="video/drusa2/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/drusa2-a.jpg" width="480" height="854" loading="lazy" alt=""></span><b>The good weeks</b><small>1 video + brief · 9:16</small></a>
+      </div>
+      <h3 class="fgroup">Story, news and text</h3>
+      <div class="folds">
+        <a class="fold" href="video/vsl01/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/vsl01-a.jpg" width="480" height="854" loading="lazy" alt=""></span><b>If the cream works, why keep buying?</b><small>1 video + brief · 9:16</small></a>
+        <a class="fold" href="video/tv01/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/tv01-h1.jpg" width="480" height="854" loading="lazy" alt=""></span><b>Graham, the op that got cancelled</b><small>1 video + brief · 9:16</small></a>
+        <a class="fold" href="video/tl01us/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/tl01us-h1.jpg" width="480" height="600" loading="lazy" alt=""></span><b>What two capsules do in sixty days</b><small>3 videos + brief · 4:5</small></a>
+        <a class="fold" href="video/tsqus/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/tsqus-01.jpg" width="480" height="854" loading="lazy" alt=""></span><b>They were wrong</b><small>2 videos + brief · 9:16</small></a>
+      </div>
+      <h3 class="fgroup">After the checkout</h3>
+      <div class="folds">
+        <a class="fold" href="video/upsell/"><span class="tab" aria-hidden="true"></span><span class="thumb"><img src="video/p/upsell-v4.jpg" width="480" height="854" loading="lazy" alt=""></span><b>The box is still open</b><small>1 video + brief · 9:16</small></a>
+      </div>
+    </div>
+  </div>
+</section><!--/videos-->
 <section id="ads">
   <div class="wrap">
     <div class="sec-head">
