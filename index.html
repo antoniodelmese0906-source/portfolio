@@ -111,6 +111,14 @@ section, .case, header { scroll-margin-top: 62px; }
 
 .edge-line { margin-top: 34px; font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: clamp(1.5rem, 3.2vw, 2.3rem); line-height: 1.05; max-width: 30ch; text-wrap: balance; }
 
+/* objections */
+.qa { border-top: 2px solid var(--ink); margin: 0; }
+.qa > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 12px 40px; padding: 24px 0 26px; border-bottom: 1px solid var(--line); }
+.qa dt { font-family: var(--display); font-stretch: 75%; font-weight: 800; font-size: clamp(1.35rem, 2.6vw, 1.9rem); line-height: 1.08; text-wrap: balance; }
+.qa dd { margin: 0; font-size: 16.5px; max-width: 58ch; }
+.qa dd a { color: var(--teal); }
+@media (max-width: 640px) { .qa > div { grid-template-columns: 1fr; padding: 20px 0 22px; } }
+
 /* cases */
 .case { padding: 44px 0 52px; border-top: 2px solid var(--ink); display: grid; gap: 28px; }
 .case-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px 32px; align-items: end; }
@@ -1094,6 +1102,42 @@ footer { background: var(--ink); color: #8c949c; font-family: var(--mono); font-
         </tbody>
       </table>
     </div>
+  </div>
+</section>
+
+<section id="objections">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono">Straight answers</p>
+      <h2>What you're probably thinking.</h2>
+      <p>Six doubts, answered here, so the call can be about your product.</p>
+    </div>
+    <dl class="qa">
+      <div>
+        <dt>"How do I know the numbers are real?"</dt>
+        <dd><a href="#pages">The pages</a> are live. Click them. The videos are linked, and so is the competitor's ad I started from in <a href="#case-04">case 04</a>. On a call I open the ad account.</dd>
+      </div>
+      <div>
+        <dt>"You've never managed a big budget."</dt>
+        <dd>You won't find a spend figure here. It was my own money, so I had to know the break-even of every pack and when to cut. Same video ad: <a href="#case-01">$139 an order on the product page, $62 through the quiz</a>. I paid for both. That's the read you're hiring.</dd>
+      </div>
+      <div>
+        <dt>"You've only worked on your own brands."</dt>
+        <dd>Yes, so I've had to care about the whole path: research, offer, script, page, result. And I already work the way your team does. I write the script and <a href="#brief">the five sheets</a>, an editor cuts from them, we review on Frame.io. With you, I do the scripts and briefs, and your team does the rest.</dd>
+      </div>
+      <div>
+        <dt>"I'll have to manage you."</dt>
+        <dd>3% of buyers took my first upsell video. I read where people left, cut the script from 22 minutes to 7:37, moved the offer up and raised the price. <a href="#case-02">It went to 28%</a>. Then I read the refunds. That's how I work: find the leak, fix it, read what it cost. You give me the product and the goal.</dd>
+      </div>
+      <div>
+        <dt>"So AI does the work."</dt>
+        <dd>It does the sorting. Research, teardowns and copy checks run on Claude skills I built, and I correct what comes out. The script and the brief are mine: which belief to move, which line to cut, which page the ad lands on. Read <a href="#script">the script</a>, then judge.</dd>
+      </div>
+      <div>
+        <dt>"You know one niche."</dt>
+        <dd>The product changes. The work doesn't: read what buyers say, find what they believe now, write to that. I've done it for a health supplement, women's fashion for 50+ and a pain relief product before launch. The real test is yours, and it's the next thing on this page.</dd>
+      </div>
+    </dl>
   </div>
 </section>
 
